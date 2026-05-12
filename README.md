@@ -204,9 +204,9 @@ Sensor: T=25.3°C, H=68.5%, SM=45.2% -> Crop: Rice
 - Mobile app interface
 
 ## 📝 Project Credits
-**Type**: Final Year Engineering Project  
+**Type**: 3rd Year Engineering Project  
 **Domain**: IoT + Machine Learning  
-**Hardware**: Arduino Uno R3  
+**Hardware**:  DHT11 , ESP8266 WiFi ,Arduino Uno R3
 **Software**: Python, Flask, scikit-learn  
 **Frontend**: HTML5, CSS3, JavaScript
 
